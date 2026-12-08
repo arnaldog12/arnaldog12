@@ -33,7 +33,7 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 ## ⚡ Tech stack
 
 **🤖 Agents & LLMs**<br>
-<img src="./assets/icon-agno.svg" width="48" height="48" alt="Agno"/> <img src="./assets/icon-google-adk.svg" width="48" height="48" alt="Google ADK"/>
+<img src="./assets/icon-agno.svg" width="48" height="48" alt="Agno"/> <img src="./assets/icon-google-adk.svg" width="48" height="48" alt="Google ADK"/> <img src="./assets/icon-langfuse.svg" width="48" height="48" alt="Langfuse"/> <img src="./assets/icon-deepeval.svg" width="48" height="48" alt="DeepEval"/> <img src="./assets/icon-jev.png" width="48" height="48" alt="Jev by TypeSafe AI"/>
 
 **🧠 Machine Learning**<br>
 <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn&theme=dark" alt="Python, TensorFlow, PyTorch, Scikit-learn"/>
