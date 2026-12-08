@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arnaldo-gualberto/"><img src="https://img.shields.io/badge/LinkedIn-0b1733?style=for-the-badge&logo=linkedin&logoColor=8fa8d3" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/arnaldo-gualberto/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn"/></a>
   <a href="https://medium.com/@arnaldog12"><img src="https://img.shields.io/badge/Medium-0b1733?style=for-the-badge&logo=medium&logoColor=8fa8d3" alt="Medium"/></a>
   <a href="https://www.udemy.com/course/redes-neurais/?referralCode=34C61CFBEACD87D2FD37"><img src="https://img.shields.io/badge/Udemy-0b1733?style=for-the-badge&logo=udemy&logoColor=8fa8d3" alt="Udemy"/></a>
   <a href="https://orcid.org/0000-0003-3502-9041"><img src="https://img.shields.io/badge/ORCID-0b1733?style=for-the-badge&logo=orcid&logoColor=8fa8d3" alt="ORCID"/></a>
@@ -64,7 +64,7 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 
 ## 💼 Experience
 
-| | Role | Company | Period |
+| | Role | Organization | Period |
 |:-:|---|---|---|
 | 🟦 | **AI Tech Lead** | **Praso** | May 2026 – present |
 | 🟦 | **Google Developer Expert in Machine Learning** | Google Developers | Oct 2018 – present |
@@ -72,7 +72,7 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 | ⬜ | Founding Team, Staff Generative AI Engineer | Advolve (acquired by iFood) | Apr 2024 – Apr 2026 |
 | ⬜ | Founding Team, Senior Data Scientist | Arado | May 2022 – Mar 2024 |
 | ⬜ | Senior MLOps Engineer / Tech Lead | Wildlife Studios | Nov 2019 – May 2022 |
-| ⬜ | Postgraduate professor, ML & IoT | Unipê | Feb 2020 – Apr 2022 |
+| ⬜ | PhD Researcher in Deep Learning | Federal University of Campina Grande (UFCG) | Feb 2019 – Jul 2023 |
 | ⬜ | Machine Learning Researcher | Vsoft Technology | Aug 2016 – Sep 2019 |
 
 ## 🎓 Education & certifications
@@ -80,12 +80,12 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 - 🧠 **PhD in Deep Learning**, UFCG (2019 – 2023)
 - 💻 **MSc and BSc in Computer Science**, UFPB
 - ☁️ **AWS Certified Machine Learning – Specialty** (2025 – 2028)
-- **TensorFlow Developer Certificate** — Google (2020–2023)
-- 🔠 **Natural Language Processing Specialization**, DeepLearning.AI (2024)
-- 💬 **Generative AI with Large Language Models**, DeepLearning.AI & AWS (2024)
-- **[Deploying Machine Learning Models](https://coursera.org/account/accomplishments/verify/GHAEDHZ8WTVS)** — Coursera (Oct 2019)
-- **[Deep Learning Nanodegree](https://confirm.udacity.com/K2TFKA44)** — Udacity (Jan 2019)
-- **[Deep Learning Specialization](https://coursera.org/account/accomplishments/specialization/N9LQ9KRJALP2)** — Coursera (Sep 2018)
+- 🟠 **TensorFlow Developer Certificate** — Google (2020–2023)
+- 🔠 **[Natural Language Processing Specialization](https://www.deeplearning.ai/specializations/natural-language-processing/)**, DeepLearning.AI (2024)
+- 💬 **[Generative AI with Large Language Models](https://www.deeplearning.ai/courses/generative-ai-with-llms/)**, DeepLearning.AI & AWS (2024)
+- 🚀 **[Deploying Machine Learning Models](https://coursera.org/account/accomplishments/verify/GHAEDHZ8WTVS)** — Coursera (Oct 2019)
+- 🎓 **[Deep Learning Nanodegree](https://confirm.udacity.com/K2TFKA44)** — Udacity (Jan 2019)
+- 🧠 **[Deep Learning Specialization](https://coursera.org/account/accomplishments/specialization/N9LQ9KRJALP2)** — Coursera (Sep 2018)
 
 ## 📂 Featured projects
 
