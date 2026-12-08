@@ -57,7 +57,7 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 
 ## 🧩 Core skills
 
-- **Agentic & Generative AI:** LLMs, multi-agent systems, agent orchestration, multimodal agents, RAG, and MCP.
+- **Agentic & Generative AI:** LLMs, multi-agent systems, agent orchestration, multimodal agents, RAG, MCP, context engineering, and fine-tuning.
 - **Agent reliability:** Evaluation, guardrails, and human-in-the-loop (HITL).
 - **Applied Machine Learning:** Deep learning, NLP, computer vision, time-series forecasting, and recommendation systems.
 - **Production ML:** MLOps, model deployment, and monitoring.
@@ -80,8 +80,12 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 - 🧠 **PhD in Deep Learning**, UFCG (2019 – 2023)
 - 💻 **MSc and BSc in Computer Science**, UFPB
 - ☁️ **AWS Certified Machine Learning – Specialty** (2025 – 2028)
+- **TensorFlow Developer Certificate** — Google (2020–2023)
 - 🔠 **Natural Language Processing Specialization**, DeepLearning.AI (2024)
 - 💬 **Generative AI with Large Language Models**, DeepLearning.AI & AWS (2024)
+- **[Deploying Machine Learning Models](https://coursera.org/account/accomplishments/verify/GHAEDHZ8WTVS)** — Coursera (Oct 2019)
+- **[Deep Learning Nanodegree](https://confirm.udacity.com/K2TFKA44)** — Udacity (Jan 2019)
+- **[Deep Learning Specialization](https://coursera.org/account/accomplishments/specialization/N9LQ9KRJALP2)** — Coursera (Sep 2018)
 
 ## 📂 Featured projects
 
