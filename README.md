@@ -31,7 +31,7 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 ## ⚡ Tech stack
 
 **🤖 Agents & LLMs**<br>
-<img src="./assets/icon-agno.svg" width="48" height="48" alt="Agno"/> <img src="./assets/icon-google-adk.svg" width="48" height="48" alt="Google ADK"/> <img src="https://img.shields.io/badge/RAG-0b1733?style=for-the-badge&logoColor=8fa8d3" alt="RAG"/>
+<img src="./assets/icon-agno.svg" width="48" height="48" alt="Agno"/> <img src="./assets/icon-google-adk.svg" width="48" height="48" alt="Google ADK"/>
 
 **🧠 Machine Learning**<br>
 <img src="https://skillicons.dev/icons?i=py,tensorflow,pytorch,sklearn&theme=dark" alt="Python, TensorFlow, PyTorch, Scikit-learn"/>
@@ -54,6 +54,13 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 - **Praso** — Architected a WhatsApp sales agent for B2B customers who buy infrequently or have churned. The agent processes **100K messages per month**, has generated **over R$3M in sales**, and achieved a **40% account activation rate**, with **less than 10% human intervention (HITL)**.
 - **Advolve (acquired by iFood)** — As part of the founding team, architected and deployed **50+ multi-agent systems and conversational interfaces** for marketing automation, analytics, and ad optimization.
 - **Wildlife Studios** — Led MLOps for real-time recommendation systems serving **35M+ monthly requests** across four games, contributing to a **10–20% lift in in-game revenue**.
+
+## 🧩 Core skills
+
+- **Agentic & Generative AI:** LLMs, multi-agent systems, agent orchestration, multimodal agents, RAG, and MCP.
+- **Agent reliability:** Evaluation, guardrails, and human-in-the-loop (HITL).
+- **Applied Machine Learning:** Deep learning, NLP, computer vision, time-series forecasting, and recommendation systems.
+- **Production ML:** MLOps, model deployment, and monitoring.
 
 ## 💼 Experience
 
