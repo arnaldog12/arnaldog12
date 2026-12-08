@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/arnaldo-gualberto/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn"/></a>
   <a href="https://medium.com/@arnaldog12"><img src="https://img.shields.io/badge/Medium-0b1733?style=for-the-badge&logo=medium&logoColor=8fa8d3" alt="Medium"/></a>
-  <a href="https://www.udemy.com/course/redes-neurais/?referralCode=34C61CFBEACD87D2FD37"><img src="https://img.shields.io/badge/Udemy-0b1733?style=for-the-badge&logo=udemy&logoColor=8fa8d3" alt="Udemy"/></a>
+  <a href="https://www.udemy.com/course/redes-neurais/?referralCode=34C61CFBEACD87D2FD37"><img src="./assets/badge-udemy.svg" alt="Udemy"/></a>
   <a href="https://orcid.org/0000-0003-3502-9041"><img src="https://img.shields.io/badge/ORCID-0b1733?style=for-the-badge&logo=orcid&logoColor=8fa8d3" alt="ORCID"/></a>
   <img src="https://komarev.com/ghpvc/?username=arnaldog12&label=visitors&color=8fa8d3&style=for-the-badge" alt="Profile visitors"/>
 </p>
