@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" role="img" aria-label="Agno">
+  <title>Agno</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <!-- Agno mark from https://docs.agno.com/favicon.svg -->
+  <path fill="#ff4017" transform="translate(-14 -17) scale(2.4)" d="M21.7395 79.3576V89.966H52.6926V79.3576H21.7395ZM38.8391 27.6018V38.2111H61.6887L81.1604 89.966H93.7395L69.0686 27.6018H38.8391Z"/>
+</svg>

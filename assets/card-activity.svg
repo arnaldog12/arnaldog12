@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Contributions per month: 865">
+<rect x="0.5" y="0.5" width="899" height="259" rx="8" fill="#0b1733" stroke="#2c4070"/>
+<text x="50" y="36" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#8fa8d3">GitHub activity</text>
+<text x="875" y="36" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#94a2bb" text-anchor="end">865 contributions in the last 12 months</text>
+<line x1="50" y1="220.0" x2="875" y2="220.0" stroke="#2c4070" stroke-dasharray="3 4"/>
+<text x="40" y="224.0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#94a2bb" text-anchor="end">0</text>
+<line x1="50" y1="141.0" x2="875" y2="141.0" stroke="#2c4070" stroke-dasharray="3 4"/>
+<text x="40" y="145.0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#94a2bb" text-anchor="end">82</text>
+<line x1="50" y1="62.0" x2="875" y2="62.0" stroke="#2c4070" stroke-dasharray="3 4"/>
+<text x="40" y="66.0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#94a2bb" text-anchor="end">165</text>
+<rect x="65.1" y="219.0" width="38.5" height="2.0" rx="4" fill="#8fa8d3"><title>Jan/2026: 1</title></rect>
+<text x="84.4" y="213.0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">1</text>
+<text x="84.4" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Jan 26</text>
+<rect x="133.9" y="213.3" width="38.5" height="6.7" rx="4" fill="#8fa8d3"><title>Feb/2026: 7</title></rect>
+<text x="153.1" y="207.3" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">7</text>
+<text x="153.1" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Feb</text>
+<rect x="202.6" y="211.4" width="38.5" height="8.6" rx="4" fill="#8fa8d3"><title>Mar/2026: 9</title></rect>
+<text x="221.9" y="205.4" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">9</text>
+<text x="221.9" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Mar</text>
+<rect x="271.4" y="200.8" width="38.5" height="19.2" rx="4" fill="#8fa8d3"><title>Apr/2026: 20</title></rect>
+<text x="290.6" y="194.8" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">20</text>
+<text x="290.6" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Apr</text>
+<rect x="340.1" y="186.5" width="38.5" height="33.5" rx="4" fill="#8fa8d3"><title>May/2026: 35</title></rect>
+<text x="359.4" y="180.5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">35</text>
+<text x="359.4" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">May</text>
+<rect x="408.9" y="88.8" width="38.5" height="131.2" rx="4" fill="#8fa8d3"><title>Jun/2026: 137</title></rect>
+<text x="428.1" y="82.8" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">137</text>
+<text x="428.1" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Jun</text>
+<rect x="477.6" y="126.2" width="38.5" height="93.8" rx="4" fill="#8fa8d3"><title>Jul/2026: 98</title></rect>
+<text x="496.9" y="120.2" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">98</text>
+<text x="496.9" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Jul</text>
+<rect x="546.4" y="130.9" width="38.5" height="89.1" rx="4" fill="#8fa8d3"><title>Aug/2026: 93</title></rect>
+<text x="565.6" y="124.9" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">93</text>
+<text x="565.6" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Aug</text>
+<rect x="615.1" y="62.0" width="38.5" height="158.0" rx="4" fill="#8fa8d3"><title>Sep/2026: 165</title></rect>
+<text x="634.4" y="56.0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">165</text>
+<text x="634.4" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Sep</text>
+<rect x="683.9" y="126.2" width="38.5" height="93.8" rx="4" fill="#8fa8d3"><title>Oct/2026: 98</title></rect>
+<text x="703.1" y="120.2" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">98</text>
+<text x="703.1" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Oct</text>
+<rect x="752.6" y="85.0" width="38.5" height="135.0" rx="4" fill="#8fa8d3"><title>Nov/2026: 141</title></rect>
+<text x="771.9" y="79.0" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">141</text>
+<text x="771.9" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Nov</text>
+<rect x="821.4" y="161.6" width="38.5" height="58.4" rx="4" fill="#8fa8d3"><title>Dec/2026: 61</title></rect>
+<text x="840.6" y="155.6" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="11" fill="#d3dbe8" text-anchor="middle">61</text>
+<text x="840.6" y="244" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" fill="#94a2bb" text-anchor="middle">Dec</text>
+</svg>
