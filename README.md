@@ -23,6 +23,8 @@ I have a **PhD in Deep Learning** from UFCG and 10 years of practical experience
 
 I've been a **Google Developer Expert** since 2018, now in AI, and I teach neural networks in Portuguese to **3,000+ students** on [Udemy](https://www.udemy.com/course/redes-neurais/?referralCode=34C61CFBEACD87D2FD37).
 
+I'm also a **mentor in the Momento program** and a **LinkedIn Top Voice in Machine Learning**.
+
 Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 
 </td>
@@ -140,14 +142,6 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
 </td>
 </tr>
 </table>
-
-## 🎤 Talks & community
-
-- 🧬 **Digital twin: training an AI on my own personality**, DevFest Cerrado 2026
-- 🪜 **5 levels of AI agents with Google ADK**, Google I/O Extended + Build with AI, GDG Uberlândia 2026
-- 🏎️ **AI Learning Lab**, workshop on trustworthy AI with live racing telemetry, 2026
-- 🌱 **Mentor** in the Momento program
-- 🏅 **LinkedIn Top Voice** in Machine Learning
 
 ---
 
