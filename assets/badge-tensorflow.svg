@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="20" role="img" aria-label="TensorFlow" viewBox="0 0 91 20">
+  <title>TensorFlow</title>
+  <g shape-rendering="crispEdges">
+    <rect width="0" height="20" fill="#555" />
+    <rect x="0" width="91" height="20" fill="#0b1733" />
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110">
+    <svg fill="#8fa8d3" viewBox="0 0 24 24" x="5" y="3" width="14" height="14">
+      <path d="M1.292 5.856L11.54 0v24l-4.095-2.378V7.603l-6.168 3.564.015-5.31zm21.43 5.311l-.014-5.31L12.46 0v24l4.095-2.378V14.87l3.092 1.788-.018-4.618-3.074-1.756V7.603l6.168 3.564z" />
+    </svg>
+    <text x="545" y="140" textLength="630" transform="scale(.1)">TensorFlow</text>
+  </g>
+</svg>

@@ -5,9 +5,9 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/arnaldo-gualberto/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn"/></a>
-  <a href="https://medium.com/@arnaldog12"><img src="https://img.shields.io/badge/Medium-0b1733?style=for-the-badge&logo=medium&logoColor=8fa8d3" alt="Medium"/></a>
+  <a href="https://medium.com/@arnaldog12"><img src="./assets/badge-medium.svg" alt="Medium"/></a>
   <a href="https://www.udemy.com/course/redes-neurais/?referralCode=34C61CFBEACD87D2FD37"><img src="./assets/badge-udemy.svg" alt="Udemy"/></a>
-  <a href="https://orcid.org/0000-0003-3502-9041"><img src="https://img.shields.io/badge/ORCID-0b1733?style=for-the-badge&logo=orcid&logoColor=8fa8d3" alt="ORCID"/></a>
+  <a href="https://orcid.org/0000-0003-3502-9041"><img src="./assets/badge-orcid.svg" alt="ORCID"/></a>
   <img src="https://komarev.com/ghpvc/?username=arnaldog12&label=visitors&color=8fa8d3&style=for-the-badge" alt="Profile visitors"/>
 </p>
 
@@ -98,9 +98,7 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
   <h3>📘 Manual Prático do Deep Learning</h3>
   <b>Source code for my Udemy course</b><br>
   Neural networks from the inside: perceptron, Adaline, sigmoid neuron, activation functions and backpropagation, up to a full network.<br><br>
-  <img src="https://img.shields.io/badge/Python-0b1733?style=flat-square&logo=python&logoColor=8fa8d3" alt="Python"/>
-  <img src="https://img.shields.io/badge/NumPy-0b1733?style=flat-square&logo=numpy&logoColor=8fa8d3" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Jupyter-0b1733?style=flat-square&logo=jupyter&logoColor=8fa8d3" alt="Jupyter"/>
+  <img src="./assets/badge-python.svg" alt="Python"/> <img src="./assets/badge-numpy.svg" alt="NumPy"/> <img src="./assets/badge-jupyter.svg" alt="Jupyter"/>
 </td>
 </tr>
 <tr>
@@ -109,17 +107,14 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
   <h3>📈 Machine Learning</h3>
   <b>Algorithms in notebooks</b><br>
   Study and implementation of the main machine learning algorithms.<br><br>
-  <img src="https://img.shields.io/badge/Python-0b1733?style=flat-square&logo=python&logoColor=8fa8d3" alt="Python"/>
-  <img src="https://img.shields.io/badge/Jupyter-0b1733?style=flat-square&logo=jupyter&logoColor=8fa8d3" alt="Jupyter"/>
+  <img src="./assets/badge-python.svg" alt="Python"/> <img src="./assets/badge-jupyter.svg" alt="Jupyter"/>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/arnaldog12/Deep-Learning"><img src="./assets/projeto-dl.svg" width="100%" alt="🧠 Deep Learning"/></a>
   <h3>🧠 Deep Learning</h3>
   <b>Models, architectures and frameworks</b><br>
   Study and implementation of deep learning models and applications.<br><br>
-  <img src="https://img.shields.io/badge/TensorFlow-0b1733?style=flat-square&logo=tensorflow&logoColor=8fa8d3" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/Keras-0b1733?style=flat-square&logo=keras&logoColor=8fa8d3" alt="Keras"/>
-  <img src="https://img.shields.io/badge/Jupyter-0b1733?style=flat-square&logo=jupyter&logoColor=8fa8d3" alt="Jupyter"/>
+  <img src="./assets/badge-tensorflow.svg" alt="TensorFlow"/> <img src="./assets/badge-keras.svg" alt="Keras"/> <img src="./assets/badge-jupyter.svg" alt="Jupyter"/>
 </td>
 </tr>
 <tr>
@@ -128,17 +123,14 @@ Away from the keyboard: 🎾 tennis, ⚽ football and 🎬 movies.
   <h3>⚽ caRtola</h3>
   <b>Main contributor</b><br>
   CartolaFC data extraction, exploratory analysis and predictive models. Project by henriquepgomide.<br><br>
-  <img src="https://img.shields.io/badge/Python-0b1733?style=flat-square&logo=python&logoColor=8fa8d3" alt="Python"/>
-  <img src="https://img.shields.io/badge/R-0b1733?style=flat-square&logo=r&logoColor=8fa8d3" alt="R"/>
+  <img src="./assets/badge-python.svg" alt="Python"/> <img src="./assets/badge-r.svg" alt="R"/>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/arnaldog12/icaonet"><img src="./assets/projeto-icaonet.svg" width="100%" alt="ICAONet"/></a>
   <h3>ICAONet</h3>
   <b>PhD research in computer vision</b><br>
   A deep multitask learning model that checks whether facial photographs meet ISO/IEC 19794-5 requirements.<br><br>
-  <img src="https://img.shields.io/badge/TensorFlow-0b1733?style=flat-square&logo=tensorflow&logoColor=8fa8d3" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/Keras-0b1733?style=flat-square&logo=keras&logoColor=8fa8d3" alt="Keras"/>
-  <img src="https://img.shields.io/badge/Jupyter-0b1733?style=flat-square&logo=jupyter&logoColor=8fa8d3" alt="Jupyter"/>
+  <img src="./assets/badge-tensorflow.svg" alt="TensorFlow"/> <img src="./assets/badge-keras.svg" alt="Keras"/> <img src="./assets/badge-jupyter.svg" alt="Jupyter"/>
 </td>
 </tr>
 </table>
